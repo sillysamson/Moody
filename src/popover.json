@@ -1,0 +1,30 @@
+{
+  "popover": {
+    "presentation": {
+      "duration": 380,
+      "spring": true,
+      "dampingRatio": 0.62,
+      "initialVelocity": 0,
+      "bounce": 0.12
+    },
+    "scale": {
+      "from": 0.4,
+      "to": 1.0
+    },
+    "opacity": {
+      "from": 0,
+      "to": 1,
+      "duration": 160
+    },
+    "content": {
+      "delay": 90,
+      "duration": 170
+    },
+    "dismissal": {
+      "duration": 300,
+      "dampingRatio": 0.68,
+      "reverseOrigin": true
+    },
+    "interruptible": true
+  }
+}

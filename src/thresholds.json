@@ -1,0 +1,9 @@
+{
+  "emaSpan": 7, "emaMinDays": 7, "trendWindow": 7,
+  "minPairs": 10, "minGroupDays": 5, "minAnomalyDays": 14,
+  "zCutoff": 2.5, "madCutoff": 3.5,
+  "minEffect": 0.3, "minCorrelation": 0.3, "minLift": 1.2,
+  "maxFindings": 8, "maxSuggestions": 2, "cooldownHours": 24,
+  "lowMood": 2.5, "goodMood": 3.5, "highStress": 4,
+  "inactiveMinutes": 20, "skipStreak": 3, "positiveStreak": 5
+}
